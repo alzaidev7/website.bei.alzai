@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Documentation of Industrial Visit – Bursa Efek Indonesia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER (FOTO PROFIL PENGGANTI LOGO IDX) -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#beranda" class="brand">
+        <div class="avatar-logo">
+          <img src="assets/images/profil.jpg" alt="Foto Profil Ali Zaidan" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <span class="avatar-fallback" style="display: none;">AZ</span>
+        </div>
+        <div>
+          <span class="brand-title">Ali Zaidan Al Fathin</span>
+          <span class="brand-sub">Kelas XI RPL 1 • Industrial Visit BEI</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" class="nav-item active">Beranda</a>
+        <a href="#penjelasan" class="nav-item">Profil &amp; Materi BEI</a>
+        <a href="#kegiatan" class="nav-item">Kegiatan</a>
+        <a href="#galeri" class="nav-item">Galeri (10 Foto)</a>
+        <a href="#vlog" class="nav-item">Vlog 90 Detik</a>
+        <a href="#kesimpulan" class="nav-item">Kesimpulan</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 1. LANDING PAGE -->
+    <section id="beranda" class="neu-card hero-box">
+      <span class="pill-badge">Digital Documentation of Industrial Visit</span>
+      <h1>Kunjungan Industri – <span class="text-accent">Bursa Efek Indonesia</span></h1>
+      <p class="hero-desc">
+        Dokumentasi dan rangkuman pembelajaran kunjungan studi ke Gedung Bursa Efek Indonesia (SCBD, Jakarta): mengenal peran pasar modal, cara kerja transaksi saham, dokumentasi 10 momen kegiatan, serta video vlog ringkas 90 detik.
+      </p>
+      <div class="hero-actions">
+        <a href="#penjelasan" class="btn btn-primary">Baca Penjelasan BEI</a>
+        <a href="#galeri" class="btn btn-soft">Lihat 10 Foto</a>
+        <a href="#vlog" class="btn btn-soft">▶ Tonton Vlog</a>
+      </div>
+    </section>
+
+    <!-- 2. PENJELASAN PROFIL BEI & CARA KERJA PASAR MODAL -->
+    <section id="penjelasan" class="section-block">
+      <div class="section-header">
+        <span class="section-tag">01 • Penjelasan Materi</span>
+        <h2>Profil Bursa Efek Indonesia &amp; Cara Kerja Saham</h2>
+      </div>
+
+      <div class="neu-card stack-lg">
+        <div class="two-col">
+          <div>
+            <h3>Apa itu Bursa Efek Indonesia (BEI)?</h3>
+            <p class="body-text">
+              <strong>PT Bursa Efek Indonesia (BEI)</strong> adalah lembaga yang menyelenggarakan dan menyediakan sistem serta sarana untuk mempertemukan penawaran jual dan beli efek (surat berharga) antar pihak secara teratur, wajar, dan efisien. BEI resmi berdiri pada tahun <strong>2007</strong> dari penggabungan Bursa Efek Jakarta (BEJ) dan Bursa Efek Surabaya (BES).
+            </p>
+            <p class="body-text">
+              BEI berperan sebagai penyedia infrastruktur perdagangan dan aturan main, sedangkan masyarakat bertransaksi melalui <strong>Perusahaan Sekuritas Anggota Bursa</strong> yang terdaftar dan diawasi oleh <strong>Otoritas Jasa Keuangan (OJK)</strong>.
+            </p>
+          </div>
+
+          <div class="stack-sm">
+            <div class="info-row neu-inset">
+              <span>Lokasi Gedung BEI</span>
+              <strong>Kawasan SCBD, Jakarta Selatan</strong>
+            </div>
+            <div class="info-row neu-inset">
+              <span>Pengawas Pasar Modal</span>
+              <strong>Otoritas Jasa Keuangan (OJK)</strong>
+            </div>
+            <div class="info-row neu-inset">
+              <span>Lembaga Kliring &amp; Kustodian</span>
+              <strong>KPEI &amp; KSEI</strong>
+            </div>
+            <div class="info-row neu-inset">
+              <span>Satuan Perdagangan Saham</span>
+              <strong>1 Lot = 100 Lembar Saham</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div>
+          <h3 style="margin-bottom: 12px;">Alur Sederhana Transaksi di Pasar Modal</h3>
+          <div class="grid-4">
+            <div class="step-box neu-inset">
+              <span class="step-num">01</span>
+              <h4>Perusahaan (IPO)</h4>
+              <p>Perusahaan menawarkan saham ke publik untuk memperoleh modal ekspansi dan mencatatkannya di BEI.</p>
+            </div>
+            <div class="step-box neu-inset">
+              <span class="step-num">02</span>
+              <h4>Investor &amp; Sekuritas</h4>
+              <p>Investor membuka Rekening Efek &amp; RDN di perusahaan sekuritas untuk mengirim pesanan beli atau jual.</p>
+            </div>
+            <div class="step-box neu-inset">
+              <span class="step-num">03</span>
+              <h4>Sistem Perdagangan</h4>
+              <p>Sistem BEI mempertemukan antrian harga beli (Bid) dan harga jual (Offer) sesuai mekanisme pasar.</p>
+            </div>
+            <div class="step-box neu-inset">
+              <span class="step-num">04</span>
+              <h4>Penyelesaian Efek</h4>
+              <p>Transaksi diproses penjaminannya oleh KPEI dan kepemilikan saham dicatat secara elektronik di KSEI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RANGKAIAN KEGIATAN -->
+    <section id="kegiatan" class="section-block">
+      <div class="section-header">
+        <span class="section-tag">02 • Rangkaian Kegiatan</span>
+        <h2>Alur Kunjungan Studi (Mulai Keberangkatan bus di pukul 07.11 WIB)</h2>
+      </div>
+
+      <div class="neu-card">
+        <div class="timeline-list">
+          <div class="timeline-row neu-inset">
+            <span class="time-badge">07.11 WIB</span>
+            <div>
+              <h4>Berkumpul &amp; Pengarahan Awal</h4>
+              <p>Peserta berkumpul untuk pengecekan kehadiran, penjelasan tujuan study tour ke BEI, serta pembagian tugas dokumentasi.</p>
+            </div>
+          </div>
+
+          <div class="timeline-row neu-inset">
+            <span class="time-badge">Sesi Pagi</span>
+            <div>
+              <h4>Perjalanan &amp; Tiba di Gedung BEI</h4>
+              <p>Rombongan berangkat menuju kawasan SCBD Jakarta, melakukan registrasi tamu, dan memasuki ruang edukasi BEI.</p>
+            </div>
+          </div>
+
+          <div class="timeline-row neu-inset">
+            <span class="time-badge">Sesi Materi</span>
+            <div>
+              <h4>Pemaparan Pasar Modal, Saham &amp; Aplikasi IDX</h4>
+              <p>Narasumber menjelaskan konsep dasar saham, indeks (IHSG &amp; LQ45), cara membaca data saham di aplikasi IDX, serta edukasi investasi aman.</p>
+            </div>
+          </div>
+
+          <div class="timeline-row neu-inset">
+            <span class="time-badge">Penutup</span>
+            <div>
+              <h4>Tanya Jawab &amp; Dokumentasi Foto / Video</h4>
+              <p>Diskusi interaktif bersama tim BEI, dilanjutkan pengambilan 10 foto dokumentasi dan rekaman video vlog kunjungan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALERI 10 FOTO -->
+    <section id="galeri" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">03 • Dokumentasi Foto</span>
+          <h2>Galeri Kunjungan Industri (10 Foto)</h2>
+        </div>
+        <span class="muted-small">Klik foto untuk memperbesar tampilan</span>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- 5. VIDEO VLOG KUNJUNGAN (90 DETIK) -->
+    <section id="vlog" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">04 • Dokumentasi Video</span>
+          <h2>Video Vlog Kunjungan (Durasi 90 Detik)</h2>
+        </div>
+        <span class="pill-badge" style="margin:0;">Format MP4 • 01:30</span>
+      </div>
+
+      <div class="neu-card video-card">
+        <video id="vlogPlayer" controls playsinline preload="metadata" poster="assets/images/foto-3.jpg">
+          <source src="assets/video/vlog-bei.mp4" type="video/mp4" />
+          Browser Anda tidak mendukung pemutar video HTML5.
+        </video>
+        <p class="muted-small" style="margin-top: 12px;">
+          Video merangkum suasana keberangkatan bus pukul 07.11 WIB, pemaparan materi pasar modal, pengenalan aplikasi IDX, hingga penutupan kunjungan di Gedung Bursa Efek Indonesia.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. KESIMPULAN & REFLEKSI -->
+    <section id="kesimpulan" class="section-block">
+      <div class="section-header">
+        <span class="section-tag">05 • Penutup</span>
+        <h2>Kesimpulan dan Refleksi Kegiatan</h2>
+      </div>
+
+      <div class="two-col">
+        <div class="neu-card">
+          <h3>Kesimpulan</h3>
+          <ul class="clean-list">
+            <li><strong>Peran Vital BEI:</strong> Bursa Efek Indonesia menghubungkan perusahaan yang membutuhkan modal dengan investor melalui sistem perdagangan yang transparan dan diawasi OJK.</li>
+            <li><strong>Pentingnya Literasi Data:</strong> Memahami mekanisme jual-beli saham, satuan lot, serta cara membaca informasi resmi melalui aplikasi IDX membantu pelajar mengenali dunia investasi secara rasional.</li>
+          </ul>
+        </div>
+
+        <div class="neu-card">
+          <h3>Refleksi Kegiatan</h3>
+          <blockquote class="quote-box neu-inset">
+            “Kunjungan industri ke Bursa Efek Indonesia memberikan pengalaman langsung tentang bagaimana pasar modal bekerja di balik layar. Materi yang disampaikan membuka wawasan bahwa investasi saham membutuhkan pemahaman data, analisis, dan kesadaran akan risiko sejak dini.”
+          </blockquote>
+          <p class="muted-small"><strong>Ali Zaidan Al Fathin</strong> — Kelas XI RPL 1</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Digital Documentation of Industrial Visit – Bursa Efek Indonesia • Ali Zaidan Al Fathin (Kelas XI)</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX ZOOM FOTO -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-card neu-card">
+      <button type="button" class="close-btn" id="lbClose" aria-label="Tutup">✕</button>
+      <img id="lbImg" src="" alt="Preview Foto" />
+      <div class="lb-info">
+        <strong id="lbCaption">Judul Foto</strong>
+        <span id="lbCounter">1 / 10</span>
+      </div>
+      <div class="lb-controls">
+        <button type="button" class="btn btn-soft" id="lbPrev">← Sebelumnya</button>
+        <button type="button" class="btn btn-soft" id="lbNext">Selanjutnya →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
